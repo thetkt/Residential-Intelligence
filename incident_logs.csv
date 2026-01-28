@@ -1,0 +1,301 @@
+alert_type,severity,sensor,status,recommended_action,log_id
+Leak,Low,Water,Investigating,Check system manual,1
+Disconnect,Medium,Gas,False Positive,Monitor closely,2
+Leak,Critical,Temp,Open,Immediate dispatch required,3
+Overheat,Critical,Gas,Resolved,Immediate dispatch required,4
+Pressure Drop,Medium,Temp,Open,Monitor closely,5
+Overload,Medium,Water,False Positive,Monitor closely,6
+Overheat,Critical,Electric,Investigating,Immediate dispatch required,7
+Overload,Medium,Water,Resolved,Monitor closely,8
+Leak,Medium,Temp,False Positive,Monitor closely,9
+Overheat,Low,Temp,False Positive,Check system manual,10
+Overheat,Medium,Temp,Investigating,Monitor closely,11
+Pressure Drop,Critical,Water,Investigating,Immediate dispatch required,12
+Overheat,Critical,Gas,False Positive,Immediate dispatch required,13
+Disconnect,High,Water,Investigating,Schedule maintenance,14
+Overload,Medium,Temp,Investigating,Monitor closely,15
+Leak,Medium,Temp,Open,Monitor closely,16
+Overheat,Critical,Electric,Open,Immediate dispatch required,17
+Overload,Medium,Water,Open,Monitor closely,18
+Overheat,Low,Water,False Positive,Check system manual,19
+Pressure Drop,Medium,Electric,Resolved,Monitor closely,20
+Disconnect,Critical,Gas,Resolved,Immediate dispatch required,21
+Overheat,Low,Gas,Resolved,Check system manual,22
+Overload,Critical,Gas,Investigating,Immediate dispatch required,23
+Overload,Critical,Temp,Resolved,Immediate dispatch required,24
+Overheat,High,Electric,Investigating,Schedule maintenance,25
+Overheat,Low,Water,Open,Check system manual,26
+Pressure Drop,Low,Gas,False Positive,Check system manual,27
+Overload,Medium,Water,Investigating,Monitor closely,28
+Disconnect,Critical,Gas,Resolved,Immediate dispatch required,29
+Pressure Drop,Critical,Electric,Investigating,Immediate dispatch required,30
+Leak,Critical,Electric,Open,Immediate dispatch required,31
+Pressure Drop,Medium,Electric,Open,Monitor closely,32
+Leak,Critical,Water,Investigating,Immediate dispatch required,33
+Disconnect,High,Temp,Investigating,Schedule maintenance,34
+Pressure Drop,Critical,Water,Open,Immediate dispatch required,35
+Overload,High,Water,Resolved,Schedule maintenance,36
+Disconnect,Medium,Temp,False Positive,Monitor closely,37
+Overload,Medium,Electric,Investigating,Monitor closely,38
+Overheat,Critical,Temp,False Positive,Immediate dispatch required,39
+Overload,Low,Water,Resolved,Check system manual,40
+Overload,Critical,Water,Open,Immediate dispatch required,41
+Disconnect,Low,Temp,False Positive,Check system manual,42
+Overload,Medium,Electric,Investigating,Monitor closely,43
+Leak,High,Electric,Investigating,Schedule maintenance,44
+Overheat,Critical,Electric,False Positive,Immediate dispatch required,45
+Overheat,High,Electric,Resolved,Schedule maintenance,46
+Overheat,High,Temp,False Positive,Schedule maintenance,47
+Pressure Drop,Low,Gas,False Positive,Check system manual,48
+Overheat,Critical,Gas,False Positive,Immediate dispatch required,49
+Overload,Critical,Gas,Open,Immediate dispatch required,50
+Leak,High,Water,False Positive,Schedule maintenance,51
+Pressure Drop,Critical,Temp,Resolved,Immediate dispatch required,52
+Disconnect,High,Electric,False Positive,Schedule maintenance,53
+Overheat,Low,Water,Resolved,Check system manual,54
+Overload,Critical,Gas,Open,Immediate dispatch required,55
+Leak,Critical,Water,False Positive,Immediate dispatch required,56
+Pressure Drop,Low,Water,False Positive,Check system manual,57
+Overload,Low,Water,False Positive,Check system manual,58
+Disconnect,Medium,Water,Resolved,Monitor closely,59
+Pressure Drop,Low,Electric,Investigating,Check system manual,60
+Pressure Drop,Critical,Temp,Investigating,Immediate dispatch required,61
+Overload,Critical,Electric,Investigating,Immediate dispatch required,62
+Leak,High,Gas,Open,Schedule maintenance,63
+Leak,Critical,Temp,False Positive,Immediate dispatch required,64
+Overload,Critical,Gas,False Positive,Immediate dispatch required,65
+Leak,Medium,Temp,Investigating,Monitor closely,66
+Leak,Medium,Water,Open,Monitor closely,67
+Pressure Drop,Critical,Temp,Resolved,Immediate dispatch required,68
+Disconnect,High,Gas,Investigating,Schedule maintenance,69
+Overheat,Medium,Water,Resolved,Monitor closely,70
+Leak,Low,Electric,Open,Check system manual,71
+Pressure Drop,Medium,Gas,Investigating,Monitor closely,72
+Overload,Medium,Water,Resolved,Monitor closely,73
+Leak,High,Gas,Resolved,Schedule maintenance,74
+Overload,Critical,Water,False Positive,Immediate dispatch required,75
+Leak,Medium,Water,Investigating,Monitor closely,76
+Pressure Drop,Low,Electric,Resolved,Check system manual,77
+Pressure Drop,Low,Electric,Investigating,Check system manual,78
+Disconnect,Critical,Water,Resolved,Immediate dispatch required,79
+Leak,Low,Gas,Resolved,Check system manual,80
+Leak,High,Electric,False Positive,Schedule maintenance,81
+Disconnect,Low,Temp,Open,Check system manual,82
+Leak,Low,Electric,Investigating,Check system manual,83
+Leak,High,Gas,False Positive,Schedule maintenance,84
+Pressure Drop,Critical,Electric,Investigating,Immediate dispatch required,85
+Leak,Medium,Gas,Open,Monitor closely,86
+Disconnect,High,Water,Open,Schedule maintenance,87
+Leak,Low,Electric,Resolved,Check system manual,88
+Disconnect,High,Water,Open,Schedule maintenance,89
+Disconnect,Critical,Temp,Investigating,Immediate dispatch required,90
+Disconnect,Medium,Electric,False Positive,Monitor closely,91
+Disconnect,High,Temp,Investigating,Schedule maintenance,92
+Leak,Critical,Electric,Resolved,Immediate dispatch required,93
+Disconnect,High,Temp,Investigating,Schedule maintenance,94
+Pressure Drop,High,Water,Resolved,Schedule maintenance,95
+Leak,High,Temp,Resolved,Schedule maintenance,96
+Overload,High,Temp,Resolved,Schedule maintenance,97
+Overload,Low,Gas,False Positive,Check system manual,98
+Pressure Drop,High,Temp,Open,Schedule maintenance,99
+Disconnect,Low,Electric,Investigating,Check system manual,100
+Disconnect,High,Water,False Positive,Schedule maintenance,101
+Pressure Drop,Critical,Gas,Open,Immediate dispatch required,102
+Overload,Low,Gas,Open,Check system manual,103
+Overheat,Low,Electric,False Positive,Check system manual,104
+Disconnect,Medium,Gas,Investigating,Monitor closely,105
+Overheat,Medium,Temp,Open,Monitor closely,106
+Leak,High,Gas,False Positive,Schedule maintenance,107
+Overload,High,Gas,Investigating,Schedule maintenance,108
+Leak,Critical,Gas,Resolved,Immediate dispatch required,109
+Pressure Drop,High,Water,False Positive,Schedule maintenance,110
+Disconnect,High,Temp,Investigating,Schedule maintenance,111
+Leak,Critical,Temp,False Positive,Immediate dispatch required,112
+Disconnect,High,Electric,Open,Schedule maintenance,113
+Leak,Low,Gas,Resolved,Check system manual,114
+Overload,Critical,Gas,False Positive,Immediate dispatch required,115
+Pressure Drop,Low,Water,False Positive,Check system manual,116
+Overload,High,Temp,Resolved,Schedule maintenance,117
+Overheat,Low,Gas,Investigating,Check system manual,118
+Disconnect,Medium,Temp,Investigating,Monitor closely,119
+Pressure Drop,High,Water,Resolved,Schedule maintenance,120
+Leak,High,Water,Investigating,Schedule maintenance,121
+Overload,High,Temp,Investigating,Schedule maintenance,122
+Disconnect,Medium,Water,False Positive,Monitor closely,123
+Overheat,Medium,Water,Resolved,Monitor closely,124
+Pressure Drop,High,Electric,Investigating,Schedule maintenance,125
+Overheat,Low,Temp,False Positive,Check system manual,126
+Overload,Low,Gas,Open,Check system manual,127
+Leak,Critical,Temp,False Positive,Immediate dispatch required,128
+Overheat,Low,Water,Open,Check system manual,129
+Pressure Drop,High,Electric,Resolved,Schedule maintenance,130
+Leak,Critical,Gas,Resolved,Immediate dispatch required,131
+Leak,Critical,Temp,Investigating,Immediate dispatch required,132
+Leak,Medium,Electric,Open,Monitor closely,133
+Overheat,Medium,Water,Investigating,Monitor closely,134
+Overload,Critical,Water,False Positive,Immediate dispatch required,135
+Disconnect,High,Water,Investigating,Schedule maintenance,136
+Disconnect,High,Temp,False Positive,Schedule maintenance,137
+Leak,Critical,Electric,Investigating,Immediate dispatch required,138
+Pressure Drop,Low,Water,Resolved,Check system manual,139
+Pressure Drop,Critical,Water,False Positive,Immediate dispatch required,140
+Pressure Drop,Critical,Water,Resolved,Immediate dispatch required,141
+Leak,High,Water,Resolved,Schedule maintenance,142
+Overheat,Critical,Gas,False Positive,Immediate dispatch required,143
+Leak,Critical,Water,Open,Immediate dispatch required,144
+Overload,High,Electric,False Positive,Schedule maintenance,145
+Leak,Low,Gas,Resolved,Check system manual,146
+Leak,Medium,Gas,Open,Monitor closely,147
+Pressure Drop,Low,Gas,Investigating,Check system manual,148
+Leak,Low,Electric,Resolved,Check system manual,149
+Overload,High,Gas,Open,Schedule maintenance,150
+Pressure Drop,Medium,Water,False Positive,Monitor closely,151
+Overheat,Critical,Electric,Resolved,Immediate dispatch required,152
+Overheat,Critical,Temp,Investigating,Immediate dispatch required,153
+Disconnect,High,Electric,Investigating,Schedule maintenance,154
+Pressure Drop,Critical,Electric,Open,Immediate dispatch required,155
+Leak,Low,Gas,Open,Check system manual,156
+Leak,Critical,Water,Open,Immediate dispatch required,157
+Disconnect,Low,Temp,Open,Check system manual,158
+Pressure Drop,Medium,Water,False Positive,Monitor closely,159
+Pressure Drop,Low,Gas,False Positive,Check system manual,160
+Disconnect,High,Gas,False Positive,Schedule maintenance,161
+Disconnect,High,Gas,False Positive,Schedule maintenance,162
+Overload,High,Water,Investigating,Schedule maintenance,163
+Overload,Low,Gas,Resolved,Check system manual,164
+Disconnect,Critical,Water,False Positive,Immediate dispatch required,165
+Disconnect,Critical,Electric,Investigating,Immediate dispatch required,166
+Overload,High,Electric,False Positive,Schedule maintenance,167
+Leak,High,Gas,False Positive,Schedule maintenance,168
+Disconnect,High,Electric,Investigating,Schedule maintenance,169
+Disconnect,Critical,Electric,Open,Immediate dispatch required,170
+Pressure Drop,Critical,Water,Open,Immediate dispatch required,171
+Leak,Low,Water,Open,Check system manual,172
+Overheat,High,Temp,False Positive,Schedule maintenance,173
+Disconnect,Low,Temp,Resolved,Check system manual,174
+Overheat,Medium,Electric,Open,Monitor closely,175
+Overheat,Low,Gas,Resolved,Check system manual,176
+Overload,Critical,Temp,Open,Immediate dispatch required,177
+Pressure Drop,High,Electric,Resolved,Schedule maintenance,178
+Overload,Medium,Electric,Resolved,Monitor closely,179
+Overheat,Low,Gas,Investigating,Check system manual,180
+Pressure Drop,Low,Gas,False Positive,Check system manual,181
+Overheat,Low,Water,Investigating,Check system manual,182
+Overheat,Critical,Gas,Open,Immediate dispatch required,183
+Leak,Critical,Water,Resolved,Immediate dispatch required,184
+Overheat,Critical,Temp,Investigating,Immediate dispatch required,185
+Leak,Critical,Gas,Open,Immediate dispatch required,186
+Leak,Medium,Gas,Resolved,Monitor closely,187
+Pressure Drop,High,Electric,False Positive,Schedule maintenance,188
+Pressure Drop,Critical,Gas,Resolved,Immediate dispatch required,189
+Disconnect,Low,Temp,Open,Check system manual,190
+Overheat,Critical,Gas,Resolved,Immediate dispatch required,191
+Leak,High,Water,Resolved,Schedule maintenance,192
+Pressure Drop,Low,Gas,False Positive,Check system manual,193
+Leak,Critical,Electric,False Positive,Immediate dispatch required,194
+Disconnect,Medium,Electric,Open,Monitor closely,195
+Leak,Medium,Gas,Resolved,Monitor closely,196
+Pressure Drop,Low,Electric,Investigating,Check system manual,197
+Overload,High,Electric,Open,Schedule maintenance,198
+Pressure Drop,High,Electric,False Positive,Schedule maintenance,199
+Disconnect,Critical,Water,Resolved,Immediate dispatch required,200
+Overload,High,Water,Investigating,Schedule maintenance,201
+Overload,Low,Water,Open,Check system manual,202
+Pressure Drop,Low,Electric,Resolved,Check system manual,203
+Overheat,Medium,Gas,False Positive,Monitor closely,204
+Leak,Critical,Temp,Investigating,Immediate dispatch required,205
+Overheat,High,Temp,Open,Schedule maintenance,206
+Pressure Drop,High,Electric,Open,Schedule maintenance,207
+Leak,Critical,Temp,False Positive,Immediate dispatch required,208
+Disconnect,Critical,Water,Resolved,Immediate dispatch required,209
+Disconnect,High,Electric,Open,Schedule maintenance,210
+Leak,Medium,Temp,Investigating,Monitor closely,211
+Disconnect,Medium,Water,False Positive,Monitor closely,212
+Pressure Drop,Critical,Temp,False Positive,Immediate dispatch required,213
+Leak,Critical,Temp,Open,Immediate dispatch required,214
+Overload,Low,Electric,Investigating,Check system manual,215
+Overload,Medium,Water,False Positive,Monitor closely,216
+Leak,Medium,Electric,Investigating,Monitor closely,217
+Leak,High,Gas,Resolved,Schedule maintenance,218
+Leak,Critical,Electric,Resolved,Immediate dispatch required,219
+Disconnect,High,Electric,Open,Schedule maintenance,220
+Pressure Drop,Medium,Gas,Open,Monitor closely,221
+Disconnect,Low,Temp,Investigating,Check system manual,222
+Leak,Critical,Water,Open,Immediate dispatch required,223
+Pressure Drop,Critical,Water,Investigating,Immediate dispatch required,224
+Pressure Drop,High,Temp,False Positive,Schedule maintenance,225
+Overheat,Critical,Electric,Investigating,Immediate dispatch required,226
+Disconnect,Medium,Temp,False Positive,Monitor closely,227
+Disconnect,Medium,Water,Open,Monitor closely,228
+Disconnect,High,Water,Investigating,Schedule maintenance,229
+Overheat,Medium,Water,False Positive,Monitor closely,230
+Pressure Drop,High,Gas,Resolved,Schedule maintenance,231
+Disconnect,High,Gas,Open,Schedule maintenance,232
+Leak,Low,Temp,Investigating,Check system manual,233
+Disconnect,Critical,Electric,False Positive,Immediate dispatch required,234
+Disconnect,Medium,Water,Open,Monitor closely,235
+Disconnect,Low,Water,Resolved,Check system manual,236
+Leak,Critical,Electric,Resolved,Immediate dispatch required,237
+Leak,Critical,Gas,Investigating,Immediate dispatch required,238
+Overheat,Critical,Electric,False Positive,Immediate dispatch required,239
+Leak,Low,Electric,Investigating,Check system manual,240
+Disconnect,Low,Temp,False Positive,Check system manual,241
+Overheat,Critical,Temp,False Positive,Immediate dispatch required,242
+Overheat,High,Gas,False Positive,Schedule maintenance,243
+Pressure Drop,High,Electric,Resolved,Schedule maintenance,244
+Pressure Drop,Low,Gas,Open,Check system manual,245
+Disconnect,High,Gas,Investigating,Schedule maintenance,246
+Overheat,Critical,Temp,False Positive,Immediate dispatch required,247
+Leak,Low,Temp,Resolved,Check system manual,248
+Overheat,Medium,Temp,Resolved,Monitor closely,249
+Disconnect,Critical,Electric,Investigating,Immediate dispatch required,250
+Pressure Drop,Low,Gas,Resolved,Check system manual,251
+Disconnect,Low,Electric,False Positive,Check system manual,252
+Overload,Medium,Gas,Open,Monitor closely,253
+Pressure Drop,Critical,Water,Resolved,Immediate dispatch required,254
+Overload,Low,Gas,Investigating,Check system manual,255
+Pressure Drop,High,Temp,Open,Schedule maintenance,256
+Leak,Medium,Water,Open,Monitor closely,257
+Pressure Drop,Low,Water,False Positive,Check system manual,258
+Overheat,Medium,Electric,Resolved,Monitor closely,259
+Overheat,Critical,Gas,Resolved,Immediate dispatch required,260
+Disconnect,Medium,Electric,Open,Monitor closely,261
+Overheat,Low,Temp,Resolved,Check system manual,262
+Overheat,Low,Gas,False Positive,Check system manual,263
+Overheat,Medium,Temp,Resolved,Monitor closely,264
+Overheat,Medium,Temp,Investigating,Monitor closely,265
+Leak,Medium,Water,Resolved,Monitor closely,266
+Pressure Drop,Medium,Gas,Resolved,Monitor closely,267
+Leak,Low,Water,False Positive,Check system manual,268
+Overheat,Low,Water,Investigating,Check system manual,269
+Pressure Drop,High,Gas,Resolved,Schedule maintenance,270
+Overheat,Low,Gas,False Positive,Check system manual,271
+Overheat,Low,Temp,Open,Check system manual,272
+Overheat,Medium,Water,Resolved,Monitor closely,273
+Overload,High,Gas,False Positive,Schedule maintenance,274
+Disconnect,Medium,Water,Open,Monitor closely,275
+Disconnect,Critical,Water,False Positive,Immediate dispatch required,276
+Disconnect,Critical,Electric,Resolved,Immediate dispatch required,277
+Leak,Critical,Temp,Open,Immediate dispatch required,278
+Overheat,Critical,Water,Resolved,Immediate dispatch required,279
+Pressure Drop,High,Temp,Open,Schedule maintenance,280
+Overload,High,Temp,Investigating,Schedule maintenance,281
+Pressure Drop,High,Water,Investigating,Schedule maintenance,282
+Pressure Drop,Critical,Electric,Open,Immediate dispatch required,283
+Overheat,Medium,Temp,False Positive,Monitor closely,284
+Leak,Critical,Electric,Open,Immediate dispatch required,285
+Pressure Drop,Low,Water,False Positive,Check system manual,286
+Overheat,Medium,Gas,False Positive,Monitor closely,287
+Disconnect,Medium,Electric,Investigating,Monitor closely,288
+Overheat,Low,Gas,Open,Check system manual,289
+Overload,High,Water,Investigating,Schedule maintenance,290
+Overheat,Low,Gas,Resolved,Check system manual,291
+Pressure Drop,Medium,Temp,Resolved,Monitor closely,292
+Overheat,High,Water,Resolved,Schedule maintenance,293
+Disconnect,Medium,Gas,False Positive,Monitor closely,294
+Overload,Medium,Temp,Open,Monitor closely,295
+Overheat,Low,Water,Investigating,Check system manual,296
+Leak,Low,Water,Investigating,Check system manual,297
+Disconnect,Medium,Gas,Open,Monitor closely,298
+Overheat,Critical,Temp,False Positive,Immediate dispatch required,299
+Pressure Drop,Critical,Water,Open,Immediate dispatch required,300

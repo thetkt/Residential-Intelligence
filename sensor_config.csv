@@ -1,0 +1,301 @@
+sensor_type,safe_min,safe_max,critical_threshold,auto_action
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
+Water,0,20,18,Shut off valve
+Electric,0,1000,900,Trip breaker
+Gas,25,35,33,Ventilate
+Temp,15,30,28,Activate Cooling
